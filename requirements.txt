@@ -1,1 +1,1 @@
-sagemcom_api==1.6.0
+sagemcom_api==1.7.0
